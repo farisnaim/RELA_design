@@ -1,0 +1,41 @@
+nav id="navbar" class="fixed top-0 left-0 w-full z-50 bg-custard-800 backdrop-blur-md text-white transition-all duration-300 shadow-md px-6 lg:px-16 py-4 border-b border-chalk-800">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <a href="#home" class="flex items-center space-x-3 group">
+        <div class="w-12 h-12">
+          <img src="R_prebet.svg" alt="My Website Logo" width="100" height="100">         
+        </div>
+        <span class="text-xl font-bold tracking-tight text-chalk-400 group-hover:text-sage-500 transition-colors">
+         <img src="MyRELA.svg" alt="My Website Logo" width="80" height="80">
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#home" class="text-sm font-medium tracking-wide text-beige-100 hover:text-chalk-600 transition-colors relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-sage-500 hover:after:w-full after:transition-all">Utama</a>
+        <a href="#about" class="text-sm font-medium tracking-wide text-beige-100 hover:text-chalk-600 transition-colors relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-sage-500 hover:after:w-full after:transition-all">Mengenai RELA</a>
+        <a href="#services" class="text-sm font-medium tracking-wide text-beige-100 hover:text-chalk-600 transition-colors relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-sage-500 hover:after:w-full after:transition-all">Perkhidmatan</a>
+        <a href="#modul" class="text-sm font-medium tracking-wide text-beige-100 hover:text-chalk-600 transition-colors relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-sage-500 hover:after:w-full after:transition-all">Modul Strategi</a>
+        <a href="#contact" class="text-sm font-medium tracking-wide text-beige-100 hover:text-chalk-600 transition-colors relative after:absolute after:bottom-[-6px] after:left-0 after:w-0 after:h-[2px] after:bg-sage-500 hover:after:w-full after:transition-all">Hubungi</a>
+      </div>
+
+      <div class="hidden md:block">
+        <a href="#" class="px-6 py-2.5 rounded-full border-2 border-sage-700 text-yellow-400 font-medium text-sm tracking-wide bg-white/45 backdrop-blur-sm hover:bg-sage-200 hover:text-chalk-900 shadow-sm hover:shadow-glow transition-all duration-300">
+          Log Masuk <i class="fa-solid fa-arrow-right-to-bracket ml-2 text-xs"></i>
+        </a>
+      </div>
+
+      <button id="mobileMenuBtn" class="md:hidden text-chalk-100 hover:text-sage-200 p-2 focus:outline-none" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="absolute top-full left-0 w-full bg-chalk-900/95 backdrop-blur-md shadow-xl border-b border-chalk-800 hidden flex-col px-8 py-6 space-y-4 transition-all duration-300">
+      <a href="#home" class="mobile-link text-base font-medium text-white hover:text-sage-500">Utama</a>
+      <a href="#about" class="mobile-link text-base font-medium text-chalk-400 hover:text-sage-500">Mengenai RELA</a>
+      <a href="#services" class="mobile-link text-base font-medium text-chalk-400 hover:text-sage-500">Perkhidmatan</a>
+      <a href="#modul" class="mobile-link text-base font-medium text-chalk-400 hover:text-sage-500">Modul Strategi</a>
+      <a href="#contact" class="mobile-link text-base font-medium text-chalk-400 hover:text-sage-500">Hubungi</a>
+      <hr class="border-chalk-800">
+      <a href="#" class="w-full text-center px-6 py-3 rounded-xl bg-sage-200 text-chalk-900 font-medium block shadow-md">Log Masuk</a>
+    </div>
+  </nav>

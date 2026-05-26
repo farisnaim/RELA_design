@@ -1,0 +1,87 @@
+  <section id="services" class="py-24 bg-gradient-to-b from-custard-600 via-custard-400 to-chalk-300 px-6 lg:px-16 relative">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-4xl mx-auto mb-16 reveal">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold text-chalk-200 mb-6">Memperkasa Komuniti Melalui Inovasi Digital Bersepadu</h2>
+            <div class="w-24 h-1.5 bg-sage-500 mx-auto mb-8 rounded-full"></div>
+            <p class="text-sage-100 text-lg font-light leading-relaxed">
+                Platform sistem MyRELA mendigitalisasikan keseluruhan pengurusan keanggotaan sukarelawan, gerak kerja operasi pentadbiran, serta aksesibiliti telus kemudahan perkhidmatan awam.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+            
+            <a href="#" class="md:col-span-12 lg:col-span-6 lg:row-span-2 group block bg-gradient-to-br from-sage-800 to-armyGreen-700 p-10 lg:p-14 rounded-[2rem] shadow-glass hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 relative overflow-hidden reveal">
+                <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-custard-400/10 rounded-full blur-3xl group-hover:bg-custard-400/20 transition duration-500"></div>
+                
+                <div class="relative z-10 h-full flex flex-col justify-between">
+                    <div class="w-20 h-20 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
+                        <i class="fa-solid fa-id-card text-custard-300 text-4xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-4xl lg:text-5xl font-serif font-semibold text-white mb-4">Permohonan Online</h3>
+                        <p class="text-base text-sage-100 font-light leading-relaxed mb-8 max-w-md">Pendaftaran ahli baharu Jabatan Sukarelawan Malaysia secara pantas dan berintegrasi digital sepenuhnya.</p>
+                        <div class="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 text-sm font-semibold uppercase tracking-wider text-custard-200 group-hover:bg-custard-400 group-hover:text-armyGreen-900 transition-colors">
+                            Sila Pohon <i class="fa-solid fa-arrow-right ml-3 transition-transform group-hover:translate-x-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#" class="md:col-span-6 lg:col-span-3 group block glassmorphism p-8 rounded-[2rem] shadow-glass hover:shadow-glow transition-all duration-300 hover:bg-white transform hover:-translate-y-1.5 relative overflow-hidden reveal">
+                <div class="w-14 h-14 rounded-xl bg-sage-100 flex items-center justify-center mb-6 group-hover:bg-sage-600 transition-colors duration-300">
+                    <i class="fa-solid fa-building-shield text-sage-600 text-2xl group-hover:text-white transition-colors"></i>
+                </div>
+                <h3 class="text-2xl font-serif font-semibold text-slate-dark mb-2">Daftar Agensi</h3>
+                <p class="text-sm text-slate-dark/70 font-light leading-relaxed mb-6">Modul khas agensi korporat mahupun kerajaan bagi memohon kolaborasi dan pendaftaran skuad sokongan.</p>
+                <div class="flex items-center text-xs font-semibold uppercase tracking-wider text-sage-600">
+                    Sila Pohon <i class="fa-solid fa-chevron-right ml-2 transition-transform group-hover:translate-x-2"></i>
+                </div>
+            </a>
+
+            <a href="#" class="md:col-span-6 lg:col-span-3 group block glassmorphism p-8 rounded-[2rem] shadow-glass hover:shadow-glow transition-all duration-300 hover:bg-white transform hover:-translate-y-1.5 relative overflow-hidden reveal">
+                <div class="w-14 h-14 rounded-xl bg-sage-100 flex items-center justify-center mb-6 group-hover:bg-sage-600 transition-colors duration-300">
+                    <i class="fa-solid fa-magnifying-glass-chart text-sage-600 text-2xl group-hover:text-white transition-colors"></i>
+                </div>
+                <h3 class="text-2xl font-serif font-semibold text-slate-dark mb-2">Semak Status</h3>
+                <p class="text-sm text-slate-dark/70 font-light leading-relaxed mb-6">Semakan keputusan permohonan keanggotaan, penugasan, mahupun urusan rasmi jabatan.</p>
+                <div class="flex items-center text-xs font-semibold uppercase tracking-wider text-sage-600">
+                    Sila Pohon <i class="fa-solid fa-chevron-right ml-2 transition-transform group-hover:translate-x-2"></i>
+                </div>
+            </a>
+
+            <a href="#" class="md:col-span-4 lg:col-span-2 group block glassmorphism p-8 rounded-[2rem] shadow-glass hover:shadow-glow transition-all duration-300 hover:bg-white transform hover:-translate-y-1.5 relative overflow-hidden reveal">
+                <div class="w-14 h-14 rounded-xl bg-sage-100 flex items-center justify-center mb-6 group-hover:bg-sage-600 transition-colors duration-300">
+                    <i class="fa-solid fa-graduation-cap text-sage-600 text-2xl group-hover:text-white transition-colors"></i>
+                </div>
+                <h3 class="text-2xl font-serif font-semibold text-slate-dark mb-2">Ikuti Kursus</h3>
+                <p class="text-sm text-slate-dark/70 font-light leading-relaxed mb-6">Hab pembelajaran digital, pengurusan jadual latihan fizikal taktikal, serta pensijilan rasmi RELA.</p>
+                <div class="flex items-center text-xs font-semibold uppercase tracking-wider text-sage-600">
+                    Sila Pohon <i class="fa-solid fa-chevron-right ml-2 transition-transform group-hover:translate-x-2"></i>
+                </div>
+            </a>
+
+            <a href="#" class="md:col-span-4 lg:col-span-2 group block glassmorphism p-8 rounded-[2rem] shadow-glass hover:shadow-glow transition-all duration-300 hover:bg-white transform hover:-translate-y-1.5 relative overflow-hidden reveal">
+                <div class="w-14 h-14 rounded-xl bg-sage-100 flex items-center justify-center mb-6 group-hover:bg-sage-600 transition-colors duration-300">
+                    <i class="fa-solid fa-handshake-angle text-sage-600 text-2xl group-hover:text-white transition-colors"></i>
+                </div>
+                <h3 class="text-2xl font-serif font-semibold text-slate-dark mb-2">Mohon Kawalan</h3>
+                <p class="text-sm text-slate-dark/70 font-light leading-relaxed mb-6">Permohonan rasmi khidmat kawalan keselamatan komuniti dan bantuan kecemasan setempat.</p>
+                <div class="flex items-center text-xs font-semibold uppercase tracking-wider text-sage-600">
+                    Sila Pohon <i class="fa-solid fa-chevron-right ml-2 transition-transform group-hover:translate-x-2"></i>
+                </div>
+            </a>
+
+            <a href="#" class="md:col-span-4 lg:col-span-2 group block glassmorphism p-8 rounded-[2rem] shadow-glass hover:shadow-glow transition-all duration-300 hover:bg-white transform hover:-translate-y-1.5 relative overflow-hidden reveal">
+                <div class="w-14 h-14 rounded-xl bg-sage-100 flex items-center justify-center mb-6 group-hover:bg-sage-600 transition-colors duration-300">
+                    <i class="fa-solid fa-medal text-sage-600 text-2xl group-hover:text-white transition-colors"></i>
+                </div>
+                <h3 class="text-2xl font-serif font-semibold text-slate-dark mb-2">Pencalonan Pingat</h3>
+                <p class="text-sm text-slate-dark/70 font-light leading-relaxed mb-6">Sistem pencalonan dan semakan anugerah kehormat serta pingat jasa khidmat cemerlang anggota.</p>
+                <div class="flex items-center text-xs font-semibold uppercase tracking-wider text-sage-600">
+                    Sila Pohon <i class="fa-solid fa-chevron-right ml-2 transition-transform group-hover:translate-x-2"></i>
+                </div>
+            </a>
+            
+        </div>
+    </div>
+  </section>

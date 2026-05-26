@@ -1,0 +1,197 @@
+ <section id="modul-2" class="py-24 bg-gradient-to-b from-armyGreen-700 to-sage-400  text-white px-6 lg:px-16 relative overflow-hidden">
+    <div class="absolute top-[40%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-sage-400/5 filter blur-[120px] animate-pulse-soft"></div>
+    <div class="absolute bottom-0 left-[-10%] w-[40vw] h-[40vw] rounded-full bg-sage-400/5 filter blur-[100px] animate-pulse-soft"></div>
+    
+    <div class="max-w-[90rem] mx-auto relative z-10"> <!-- or max-w-full with padding -->
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-1 rounded-full text-xs font-semibold uppercase tracking-widest text-sage-200 mb-4">Pengurusan Dalaman</div>
+                <h2 class="text-2xl md:text-4xl font-serif font-bold tracking-tight mb-4">Modul Sistem MyRELA</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-sage-400 to-sage-600 mb-4 rounded-full"></div>
+                <p class="font-light text-base leading-relaxed text-white/90">
+                    Platform pengurusan dalaman yang menyeluruh untuk operasi RELA, dengan modul khusus untuk keanggotaan, latihan, tatatertib, logistik, dan banyak lagi.
+                </p> 
+            </div>
+        </div>
+
+        <div class="relative w-full group/carousel px-4">
+            
+            <button id="prevBtn" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 md:-translate-x-6 z-20 w-12 h-12 rounded-xl bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center text-sage-300 hover:bg-white/20 hover:text-white hover:border-sage-400/40 active:scale-95 transition-all duration-200 shadow-xl opacity-100 lg:opacity-0 lg:group-hover/carousel:opacity-100" aria-label="Slide Sebelumnya">
+                <i class="fa-solid fa-chevron-left text-lg"></i>
+            </button>
+
+            <button id="nextBtn" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 md:translate-x-6 z-20 w-12 h-12 rounded-xl bg-gradient-to-br from-sage-500 to-sage-600 flex items-center justify-center text-white hover:from-sage-400 hover:to-sage-500 active:scale-95 transition-all duration-200 shadow-md shadow-sage-900/20 opacity-100 lg:opacity-0 lg:group-hover/carousel:opacity-100" aria-label="Slide Seterusnya">
+                <i class="fa-solid fa-chevron-right text-lg"></i>
+            </button>
+
+            <style>
+                .scrollbar-none::-webkit-scrollbar { display: none; }
+                .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+                .t1-glass-sage { background: rgba(94, 132, 7, 0.486); backdrop-filter: blur(6px); }
+            </style>
+            
+            <div class="overflow-hidden w-full px-2">
+                <div id="carouselContainer" class="flex items-stretch gap-6 py-4 transition-transform duration-700 ease-out">
+                    
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-user-shield text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Anggota</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Pengurusan pendaftaran, profiling maklumat asas, rekrutmen, dan status keanggotaan aktif seluruh Malaysia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-chalkboard-user text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Latihan</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Modul penjadualan kursus kemahiran, penjejakan merit latihan asas, latihan menembak, dan pengurusan sijil kecekapan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-scale-balanced text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Tatatertib</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Sistem kawalan integriti, pemantauan aduan salah laku, rekod siasatan dalaman, tindakan disiplin, dan pematuhan etika am.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-ribbon text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Pingat</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Pengurusan pencalonan bintang penghormatan, kriteria penganugerahan pingat, rekod sijil jasa kebesaran, dan ganjaran khas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-truck-ramp-box text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Logistik</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Sistem pemantauan inventori gudang pusat, pengagihan aset pertahanan awam, kenderaan jabatan, dan inventori persenjataan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-chart-line text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Prestasi</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Metrik pencapaian KPI tahunan peringkat daerah dan negeri, penilaian kecekapan operasi, kuota tugasan, dan analitik data.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-shirt text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Pakaian</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Permohonan, penjejakan, ukuran saiz, dan pembekalan berpusat pakaian seragam rasmi operasi (No. 1 hingga No. 4).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-calendar-check text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Penugasan</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Pengurusan arahan tugasan keselamatan komuniti, penempatan bantuan bencana, rondaan kejiranan, dan log ela awam.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-building text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Pejabat</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Sistem automasi pejabat, pengurusan fail fail digital rasmi, direktori direktori cawangan negeri, dan memo dalaman.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-clock text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Kedatangan</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Perekodan kehadiran bertugas secara masa nyata, penjejakan waktu operasi kecemasan, dan sistem pengesahan geolokasi.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-users-gear text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Sumber Manusia</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Pengurusan perjawatan pegawai tetap, kenaikan pangkat, urusan cuti, penilaian prestasi tahunan staf, dan kebajikan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-calendar-days text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Program</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Kalendar aktiviti kemasyarakatan, pengurusan acara rasmi jabatan, kempen kesedaran awam, dan program khidmat bakti.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-card w-[80vw] sm:w-[45vw] md:w-[30vw] lg:w-[22vw] flex-shrink-0 group">
+                        <div class="h-full flex flex-col gap-4 p-6 rounded-2xl t1-glass-sage border border-sage-50/10 hover:border-sage-400/40 hover:bg-armyGreen-800/85 transition-all duration-200 shadow-md hover:shadow-glow transition-shadow">
+                            <div class="w-14 h-14 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                                <i class="fa-solid fa-mobile-screen-button text-3xl/10 text-sage-200"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-beige-100 mb-1">Aplikasi Mudah Alih</h3>
+                                <p class="text-xs font-light text-white/50 leading-relaxed">Integrasi gerbang mudah alih untuk keanggotaan pantas, notifikasi tugasan kecemasan semasa, dan semakan maklumat profil.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

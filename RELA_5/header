@@ -1,0 +1,56 @@
+<header id="home" class="relative pt-36 pb-20 lg:pt-48 lg:pb-32 min-h-screen flex flex-col items-center overflow-hidden z-40 bg-gradient-to-br from-armyGreen-800 via-sage-850 to-chalk-950">
+    
+    <div class="absolute top-[-20%] left-[-10%] w-[60vw] h-[60vw] rounded-full bg-chalk-200/20 mix-blend-multiply filter blur-[120px] animate-blob z-0"></div>
+    <div class="absolute top-[15%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-sage-300/40 mix-blend-multiply filter blur-[100px] animate-blob z-0" style="animation-delay: 2s;"></div>
+
+    <div class="max-w-7xl mx-auto w-full px-6 lg:px-16 flex flex-col items-center relative z-10 text-center">
+      
+      <div class="inline-flex items-center justify-center space-x-2 px-5 py-2 rounded-full shadow-sm bg-custard-800/85 backdrop-blur-md border-0 border-sage-500/50 mb-8 transform hover:scale-105 transition duration-300">
+        <span class="w-2 h-2 rounded-full bg-custard-200 animate-pulse"></span>
+        <span class="text-xs uppercase font-semibold tracking-widest text-custard-100">Platform Transformasi Digital</span>
+      </div>
+
+      <h1 class="text-5xl md:text-7xl lg:text-[5.5rem] font-serif font-bold text-custard-200 leading-[1.1] mb-8 max-w-4xl mx-auto drop-shadow-2xl">
+        Bersama, <span class="text-transparent bg-clip-text bg-gradient-to-r from-custard-200 to-white">Kita Kuat</span>
+      </h1>
+
+      <p class="text-base md:text-xl text-chalk-100 max-w-2xl mx-auto font-light leading-relaxed mb-10 opacity-90">
+        Memperkasa rakyat melalui disiplin, khidmat, teknologi, dan perpaduan nasional. Bersama memelihara keselamatan dan kesejahteraan komuniti negara.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-5 w-full">
+        <a href="#services" class="w-full sm:w-auto px-8 py-4 text-center rounded-full bg-gradient-to-r from-custard-500 to-custard-400 text-chalk-900 border-2 border-armyGreen-800 font-bold tracking-wide shadow-glow hover:shadow-glow-ambient transition-all duration-300 transform hover:-translate-y-1 hover:scale-105">
+          Servis yang Ditawarkan <i class="fa-solid fa-compass ml-2 text-sm"></i>
+        </a>
+        <a href="#about" class="w-full sm:w-auto px-8 py-4 text-center rounded-full bg-white/10 backdrop-blur-md text-white border-2 border-armyGreen-800 font-medium tracking-wide hover:bg-white/20 transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 shadow-md">
+          Modul Tersedia
+        </a>
+      </div>
+    </div>
+
+    <div class="w-full max-w-[95%] lg:max-w-[90%] mt-16 relative z-20 group">
+        <div class="w-full h-[350px] lg:h-[480px] rounded-[2rem] lg:rounded-[3rem] overflow-hidden shadow-2xl border border-white/10 relative">
+            <img src="https://images2.imgbox.com/56/96/naHIdj4K_o.png" alt="RELA Backdrop" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-chalk-900/90 via-chalk-900/40 to-transparent"></div>
+            
+            <div class="absolute bottom-8 left-8 right-8 lg:bottom-12 lg:left-12 lg:max-w-md bg-chalk-900/80 p-6 lg:p-8 rounded-3xl border border-sage-500/30 shadow-glass transform hover:-translate-y-2 transition duration-500">
+                <div class="flex items-start space-x-4">
+                    <div class="w-20 h-20 bg-sage-400 rounded-full flex items-center justify-center">
+                        <img src="https://images2.imgbox.com/4b/85/OY9rjmpe_o.png" alt="Profile Image" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-serif text-chalk-50 font-semibold tracking-wide">Teras Disiplin & Kesetiaan</h3>
+                        <p class="text-xs md:text-sm text-sage-100 mt-2 font-light leading-relaxed">
+                            Barisan sukarelawan berwibawa memacu ketahanan nasional berasaskan teknologi interaktif bersepadu.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute top-8 right-8 glassmorphism px-4 py-2.5 rounded-xl flex items-center space-x-3 shadow-lg animate-bounce" style="animation-duration: 4s;">
+                <i class="fa-solid fa-circle-check text-sage-600 text-base"></i>
+                <p class="text-[11px] font-bold tracking-wider text-chalk-900 uppercase">Patriotik & Efektif</p>
+            </div>
+        </div>
+    </div>
+  </header>

@@ -1,0 +1,3 @@
+  <button id="scrollTopBtn" class="fixed bottom-8 right-8 z-50 bg-white hover:bg-chalk-600 text-chalk-900 hover:text-white border border-chalk-200 p-4 rounded-full shadow-lg opacity-0 translate-y-10 pointer-events-none transition-all duration-300 hover:scale-110 group" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up group-hover:-translate-y-1 transition-transform"></i>
+  </button>

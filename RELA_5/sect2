@@ -1,0 +1,319 @@
+<section id="modul" class="py-24 bg-gradient-to-b from-chalk-300 via-custard-400 to-custard-600 text-armyGreen-50 px-6 lg:px-16 relative">
+    <div class="absolute top-[40%] right-[10%] w-[50vw] h-auto rounded-full bg-sage-400/5 filter blur-[120px] animate-pulse-soft"></div>
+    <div class="absolute bottom-0 left-[-10%] w-[40vw] h-auto rounded-full bg-sage-400/5 filter blur-[100px] animate-pulse-soft"></div>
+    
+    
+    <!-- Increased max-w to full (or you can set to max-w-[95rem]) for a wider belt area -->
+    <div class="max-w-[95rem] h-auto mx-auto relative z-10 overflow-visible">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal px-4">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center space-x-2 bg-chalk-400 border border-sage400-50 px-4 py-1 rounded-full text-xs font-semibold uppercase tracking-widest text-custard-800/85 mb-4">Pengurusan Dalaman</div>
+                <h2 class="text-2xl md:text-4xl font-serif text-armyGreen-800/90 font-bold tracking-tight mb-4">Iklan Program RELA</h2>
+                <div class="w-28 h-1 bg-gradient-to-r from-sage-400 to-sage-600 mb-4 rounded-full"></div>
+                <p class="font-light text-base leading-relaxed text-custard-900/95">
+                    Iklan program RELA yang menonjolkan keunikan dan manfaatnya.
+                </p> 
+            </div>
+        </div>
+
+        <style>
+            .t1-glass-sage { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); }
+            .scroll-container { scroll-behavior: smooth; }
+            .scroll-container::-webkit-scrollbar { display: none; }
+            .scroll-container { -ms-overflow-style: none; scrollbar-width: none; }
+        </style>
+        
+        <!-- Adjusted padding and added width to make the belt feel more expansive -->
+        <div id="carouselOuterWrapper" class="relative w-full group shadow-none overflow-visible py-12 px-2 md:px-8">
+            
+            <button onclick="scrollManual('left')" class="absolute left-2 lg:left-4 top-1/2 -translate-y-1/2 z-50 bg-black/50 hover:bg-sage-600/90 text-white w-12 h-12 rounded-full border border-white/10 flex items-center justify-center backdrop-blur-sm transition-all duration-300 active:scale-95 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto">
+                <i class="fa-solid fa-chevron-left text-lg"></i>
+            </button>
+
+            <button onclick="scrollManual('right')" class="absolute right-2 lg:right-4 top-1/2 -translate-y-1/2 z-50 bg-black/50 hover:bg-sage-600/90 text-white w-12 h-12 rounded-full border border-white/10 flex items-center justify-center backdrop-blur-sm transition-all duration-300 active:scale-95 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto">
+                <i class="fa-solid fa-chevron-right text-lg"></i>
+            </button>
+            
+            <div id="marqueeSlider" class="scroll-container overflow-x-auto w-full flex gap-6 items-center py-5 px-4">
+                
+                <!-- Cards width increased from 16vw to 20vw on desktop -->
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/3c/a5/KvLV7mml_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-user-shield text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Bengkel</h3>
+                        </div>
+                        
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">
+                            Penjadualan dan pengurusan bengkel pelatihan, sumber pembelajaran praktis, peralatan dan kemudahan bengkel, serta dokumentasi peserta.
+                        </p>
+
+                        <a href="detail4.html?program=bengkel" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200 mt-4">
+                            Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/22/4d/JgBrcHmI_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-chalkboard-user text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Kursus</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Kurikulum pembelajaran, pengurusan kelas, materi kursus, penilaian peserta, dan penerbitan sertifikat keselesaian kursus.</p>
+                        <a href="detail4.html?program=kursus" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/2e/60/YPIr4fJJ_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-scale-balanced text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Seminar</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Pengurusan acara seminar, pendaftaran peserta, undangan pembicara, ruang pertemuan, dan dokumentasi hasil seminar.</p>
+                        <a href="detail4.html?program=seminar" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/22/4d/JgBrcHmI_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-ribbon text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Latihan</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Program latihan terpadu, penjejakan prestasi peserta, penghargaan pencapaian, dan pengembangan keterampilan berkelanjutan.</p>
+                        <a href="detail4.html?program=latihan" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/2e/60/YPIr4fJJ_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-truck-ramp-box text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Program</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Perencanaan program strategis, alokasi sumber daya, penjadwalan aktivitas, pemantauan pelaksanaan, dan evaluasi hasil program.</p>
+                        <a href="detail4.html?program=program" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/3c/a5/KvLV7mml_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-user-shield text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Bengkel</h3>
+                        </div>
+                        
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">
+                            Penjadualan dan pengurusan bengkel pelatihan, sumber pembelajaran praktis, peralatan dan kemudahan bengkel, serta dokumentasi peserta.
+                        </p>
+
+                        <a href="detail4.html?program=bengkel" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200 mt-4">
+                            Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/22/4d/JgBrcHmI_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-chalkboard-user text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Kursus</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Kurikulum pembelajaran, pengurusan kelas, materi kursus, penilaian peserta, dan penerbitan sertifikat keselesaian kursus.</p>
+                        <a href="detail4.html?program=kursus" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/2e/60/YPIr4fJJ_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-scale-balanced text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Seminar</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Pengurusan acara seminar, pendaftaran peserta, undangan pembicara, ruang pertemuan, dan dokumentasi hasil seminar.</p>
+                        <a href="detail4.html?program=seminar" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/22/4d/JgBrcHmI_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-ribbon text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Latihan</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Program latihan terpadu, penjejakan prestasi peserta, penghargaan pencapaian, dan pengembangan keterampilan berkelanjutan.</p>
+                        <a href="detail4.html?program=latihan" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] aspect-[3/4] flex-shrink-0 group/card transition-all duration-300 ease-out hover:scale-[1.3] hover:z-50 relative overflow-hidden rounded-2xl">
+                    <div class="absolute inset-0 z-0">
+                        <img src="https://images2.imgbox.com/2e/60/YPIr4fJJ_o.jpg" 
+                            class="w-full h-full object-cover" alt="Background">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+                        
+                    </div>
+
+                    <div class="relative z-10 h-full flex flex-col justify-between p-6">
+                        <div class="flex flex-col gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-sage-500/10 flex items-center justify-center text-sage-300 group-hover/card:bg-sage-500 group-hover/card:text-white transition-all duration-300">
+                                <i class="fa-solid fa-truck-ramp-box text-2xl text-sage-200"></i>
+                            </div>
+                            <h3 class="text-base font-semibold text-beige-100">Program</h3>
+                        </div>
+                        <p class="text-[11px] font-light text-white/50 leading-relaxed mt-auto">Perencanaan program strategis, alokasi sumber daya, penjadwalan aktivitas, pemantauan pelaksanaan, dan evaluasi hasil program.</p>
+                        <a href="detail4.html?program=program" class="text-xs font-bold text-sage-300 hover:text-white transition-colors duration-200">
+                                Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Repeat for other cards with the same updated width classes: w-[70vw] sm:w-[45vw] md:w-[30vw] lg:w-[20vw] -->
+                <!-- [I have omitted the duplicate blocks for brevity, ensure you update the 'w-' classes on your remaining cards similarly] -->
+
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const slider = document.getElementById('marqueeSlider');
+        const outerWrapper = document.getElementById('carouselOuterWrapper');
+        let isPaused = false;
+        const scrollSpeed = 0.8;
+
+        function getLoopThreshold() { return slider.scrollWidth / 2; }
+
+        function autoScroll() {
+            if (!isPaused) {
+                slider.scrollLeft += scrollSpeed;
+                if (slider.scrollLeft >= getLoopThreshold()) { slider.scrollLeft = 0; }
+            }
+            requestAnimationFrame(autoScroll);
+        }
+
+        requestAnimationFrame(autoScroll);
+        outerWrapper.addEventListener('mouseenter', () => isPaused = true);
+        outerWrapper.addEventListener('mouseleave', () => isPaused = false);
+
+        function scrollManual(direction) {
+            const firstCard = slider.querySelector('.group\\/card');
+            const cardWidth = firstCard.offsetWidth + 32;
+            const threshold = getLoopThreshold();
+            
+            if (direction === 'left') {
+                slider.scrollLeft = (slider.scrollLeft <= 0) ? threshold - cardWidth : slider.scrollLeft - cardWidth;
+            } else {
+                slider.scrollLeft = (slider.scrollLeft >= threshold - 5) ? 0 : slider.scrollLeft + cardWidth;
+            }
+        }
+    </script>
+</section>

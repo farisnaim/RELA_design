@@ -1,0 +1,43 @@
+ <footer class="bg-custard-800/80 text-white py-6 px-6 md:px-8">
+    <div class="w-full max-w-7xl mx-auto flex flex-col gap-8">
+        
+        <a href="#home" class="flex items-center space-x-3 group">
+          <div class="w-12 h-12 ">
+            <img src="R_prebet.svg" alt="My Website Logo" width="100" height="100">         
+        </div>
+          <span class="text-xl font-bold tracking-tight text-chalk-200 group-hover:text-sage-900 transition-colors">
+           <img src="MyRELA.svg" alt="My Website Logo" width="80" height="80">
+          </span>
+        </a>
+
+        <div class="flex flex-col sm:flex-row items-start sm:justify-between gap-8 lg:gap-16 pt-2">
+            
+            <a href="https://www.google.com/maps/dir/?api=1&destination=2.93947541579308, 101.7043940032287"
+			target="_blank"
+			class="w-full sm:w-1/2 lg:w-3/5">
+                <p class="text-xs text-chalk-200 leading-relaxed font-light">
+                    Ibu Pejabat Jabatan Sukarelawan Malaysia (RELA),<br>
+                    Aras 7-9, Blok D4, Kompleks D,
+                    Pusat Pentadbiran Kerajaan Persekutuan,<br>
+                    62508 W.P. Putrajaya,<br> Malaysia.
+                </p>
+            </a>
+            
+            <div class="flex items-center justify-start sm:justify-end gap-6 w-full sm:w-1/2 lg:w-2/5 flex-shrink-0">
+                <a href="#" class="text-white/70 hover:text-[#fff578] transition transform hover:-translate-y-0.5 duration-200" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f text-xl"></i>
+                </a>
+                <a href="#" class="text-white/70 hover:text-[#fff578] transition transform hover:-translate-y-0.5 duration-200" aria-label="Twitter">
+                    <i class="fa-brands fa-x-twitter text-xl"></i>
+                </a>
+                <a href="#" class="text-white/70 hover:text-[#fff578] transition transform hover:-translate-y-0.5 duration-200" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+            </div>
+
+        </div>
+            <div class="max-w-8xl mx-auto border-t border-white/20 pt-8 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <p class="text-[11px] text-beige-100/40 font-light">&copy; 2026 MyRELA Jabatan Sukarelawan Malaysia. Hak Cipta Terpelihara.</p>
+        </div>
+    </div>
+  </footer>
